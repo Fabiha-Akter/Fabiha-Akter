@@ -1,0 +1,185 @@
+<svg width="900" height="260" viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190e2b" />
+      <stop offset="45%" stop-color="#35194c" />
+      <stop offset="80%" stop-color="#682c61" />
+      <stop offset="100%" stop-color="#9e4770" />
+    </linearGradient>
+
+    
+    <radialGradient id="sunsetGlow" cx="75%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#ff9ebb" stop-opacity="0.35" />
+      <stop offset="60%" stop-color="#c77dff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#190e2b" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#ffb3c6" stop-opacity="0.04" />
+    </linearGradient>
+
+    
+    <linearGradient id="petalGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe5ec" />
+      <stop offset="55%" stop-color="#ffb3c6" />
+      <stop offset="100%" stop-color="#ff758f" />
+    </linearGradient>
+    <linearGradient id="petalGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff0f3" />
+      <stop offset="65%" stop-color="#ff8fab" />
+      <stop offset="100%" stop-color="#c9184a" />
+    </linearGradient>
+
+    
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0d041a" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="bokehBlur">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+
+    
+    <g id="sakuraPetalA">
+      <path d="M0,0 C-7,-9 -8,-20 0,-25 C2,-21 3,-21 4,-25 C12,-20 11,-9 4,0 C2,3 2,3 0,0 Z" fill="url(#petalGrad1)" />
+    </g>
+    <g id="sakuraPetalB">
+      <path d="M0,0 C-5,-7 -6,-16 0,-20 C1.5,-17 2.5,-17 3.5,-20 C9.5,-16 8.5,-7 3.5,0 C1.8,2.5 1.8,2.5 0,0 Z" fill="url(#petalGrad2)" />
+    </g>
+
+    
+    <g id="sakuraFlower">
+      <g fill="url(#petalGrad1)" stroke="#ff8fab" stroke-width="0.4">
+        <path d="M0,0 C-6,-8 -7,-18 0,-22 C1.5,-19 2.5,-19 3.5,-22 C10.5,-18 9.5,-8 3.5,0 Z" transform="rotate(0)" />
+        <path d="M0,0 C-6,-8 -7,-18 0,-22 C1.5,-19 2.5,-19 3.5,-22 C10.5,-18 9.5,-8 3.5,0 Z" transform="rotate(72)" />
+        <path d="M0,0 C-6,-8 -7,-18 0,-22 C1.5,-19 2.5,-19 3.5,-22 C10.5,-18 9.5,-8 3.5,0 Z" transform="rotate(144)" />
+        <path d="M0,0 C-6,-8 -7,-18 0,-22 C1.5,-19 2.5,-19 3.5,-22 C10.5,-18 9.5,-8 3.5,0 Z" transform="rotate(216)" />
+        <path d="M0,0 C-6,-8 -7,-18 0,-22 C1.5,-19 2.5,-19 3.5,-22 C10.5,-18 9.5,-8 3.5,0 Z" transform="rotate(288)" />
+      </g>
+      
+      <circle cx="0" cy="0" r="3" fill="#a4133c" />
+      <circle cx="0" cy="-5" r="0.8" fill="#ffe5ec" />
+      <circle cx="4.7" cy="-1.5" r="0.8" fill="#ffe5ec" />
+      <circle cx="2.9" cy="4" r="0.8" fill="#ffe5ec" />
+      <circle cx="-2.9" cy="4" r="0.8" fill="#ffe5ec" />
+      <circle cx="-4.7" cy="-1.5" r="0.8" fill="#ffe5ec" />
+    </g>
+  </defs>
+
+  <style>
+    /* Realistic Wind-Drifting Petal Animations */
+    @keyframes drift1 {
+      0% { transform: translate(0px, -30px) rotate(0deg) scale(0.9); opacity: 0; }
+      12% { opacity: 0.95; }
+      40% { transform: translate(-45px, 95px) rotate(130deg) scale(1); }
+      75% { transform: translate(-110px, 195px) rotate(260deg) scale(0.85); }
+      100% { transform: translate(-165px, 285px) rotate(360deg) scale(0.8); opacity: 0; }
+    }
+    @keyframes drift2 {
+      0% { transform: translate(0px, -30px) rotate(35deg) scale(0.75); opacity: 0; }
+      15% { opacity: 0.85; }
+      50% { transform: translate(-75px, 120px) rotate(-110deg) scale(0.9); }
+      100% { transform: translate(-190px, 285px) rotate(-290deg) scale(0.7); opacity: 0; }
+    }
+    @keyframes drift3 {
+      0% { transform: translate(0px, -30px) rotate(-20deg) scale(1.05); opacity: 0; }
+      10% { opacity: 1; }
+      35% { transform: translate(-30px, 85px) rotate(95deg) scale(0.95); }
+      70% { transform: translate(-95px, 185px) rotate(215deg) scale(1); }
+      100% { transform: translate(-140px, 285px) rotate(340deg) scale(0.85); opacity: 0; }
+    }
+    @keyframes breezeSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(1.8deg); }
+    }
+    @keyframes floatBokeh {
+      0%, 100% { transform: translateY(0px); opacity: 0.25; }
+      50% { transform: translateY(-10px); opacity: 0.65; }
+    }
+
+    .branch-sway { transform-origin: 0px 0px; animation: breezeSway 6s ease-in-out infinite; }
+    .branch-sway-r { transform-origin: 900px 260px; animation: breezeSway 7s ease-in-out infinite reverse; }
+
+    .p1 { animation: drift1 7.2s ease-in-out infinite; }
+    .p2 { animation: drift2 8.8s ease-in-out infinite 1.1s; }
+    .p3 { animation: drift3 6.5s ease-in-out infinite 2.3s; }
+    .p4 { animation: drift1 9.2s ease-in-out infinite 3.4s; }
+    .p5 { animation: drift2 7.6s ease-in-out infinite 0.5s; }
+    .p6 { animation: drift3 8.1s ease-in-out infinite 4.2s; }
+    .p7 { animation: drift1 6.9s ease-in-out infinite 1.8s; }
+    .p8 { animation: drift2 9.5s ease-in-out infinite 2.9s; }
+    .p9 { animation: drift3 7.4s ease-in-out infinite 5.1s; }
+    .p10 { animation: drift1 8.3s ease-in-out infinite 0.9s; }
+    .p11 { animation: drift2 6.8s ease-in-out infinite 3.7s; }
+    .p12 { animation: drift3 8.9s ease-in-out infinite 2.1s; }
+
+    .bokeh { animation: floatBokeh 5s ease-in-out infinite; }
+    .name-text { font-family: 'Georgia', 'Times New Roman', serif; font-weight: 700; font-size: 42px; letter-spacing: 2px; fill: #fff5f8; }
+    .role-text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; font-size: 14.5px; letter-spacing: 2.2px; fill: #ffd6e0; text-transform: uppercase; }
+    .sub-text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 0.8px; fill: #e0aaff; }
+  </style>
+
+  
+  <rect width="900" height="260" rx="16" fill="url(#skyGrad)" />
+  <rect width="900" height="260" rx="16" fill="url(#sunsetGlow)" />
+
+  
+  <path d="M0,260 L0,195 Q160,150 320,190 T650,175 T900,195 L900,260 Z" fill="#140924" opacity="0.55" />
+  <path d="M0,260 L0,215 Q240,185 480,215 T900,200 L900,260 Z" fill="#0e051a" opacity="0.7" />
+
+  
+  <circle cx="150" cy="70" r="8" fill="#ffb3c6" filter="url(#bokehBlur)" class="bokeh" style="animation-delay: 0.3s" />
+  <circle cx="760" cy="65" r="11" fill="#e0aaff" filter="url(#bokehBlur)" class="bokeh" style="animation-delay: 1.4s" />
+  <circle cx="680" cy="200" r="7" fill="#ff8fab" filter="url(#bokehBlur)" class="bokeh" style="animation-delay: 2.2s" />
+  <circle cx="230" cy="205" r="9" fill="#c77dff" filter="url(#bokehBlur)" class="bokeh" style="animation-delay: 0.8s" />
+
+  
+  <g class="p2"><use href="#sakuraPetalB" x="240" y="0" /></g>
+  <g class="p5"><use href="#sakuraPetalB" x="480" y="0" /></g>
+  <g class="p8"><use href="#sakuraPetalB" x="720" y="0" /></g>
+  <g class="p11"><use href="#sakuraPetalB" x="840" y="0" /></g>
+
+  
+  <rect x="195" y="48" width="510" height="164" rx="14" fill="url(#glassCard)" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" filter="url(#softShadow)" />
+
+  
+  <text x="450" y="102" text-anchor="middle" filter="url(#softShadow)" class="name-text">Fabiha Akter</text>
+  <line x1="330" y1="118" x2="570" y2="118" stroke="#ffb3c6" stroke-opacity="0.4" stroke-width="1" />
+  <text x="450" y="143" text-anchor="middle" class="role-text">Software Engineering • Data Science &amp; Analytics</text>
+  <text x="450" y="172" text-anchor="middle" class="sub-text">B.Sc. in Software Engineering — Daffodil International University</text>
+
+  
+  <g class="branch-sway" filter="url(#softShadow)">
+    <path d="M-15,28 C45,35 95,22 165,-5 M55,27 C85,55 115,68 148,72 M100,15 C120,30 135,34 155,32" stroke="#230c29" stroke-width="4.5" fill="none" stroke-linecap="round" />
+    <use href="#sakuraFlower" transform="translate(155, -2) scale(0.75)" />
+    <use href="#sakuraFlower" transform="translate(115, 14) scale(0.95)" />
+    <use href="#sakuraFlower" transform="translate(142, 70) scale(0.8)" />
+    <use href="#sakuraFlower" transform="translate(88, 52) scale(0.65)" />
+    <use href="#sakuraFlower" transform="translate(48, 28) scale(0.85)" />
+  </g>
+
+  
+  <g class="branch-sway-r" filter="url(#softShadow)">
+    <path d="M915,225 C850,215 795,230 725,255 M840,224 C810,192 775,180 740,178 M790,235 C770,218 750,214 730,218" stroke="#230c29" stroke-width="4.5" fill="none" stroke-linecap="round" />
+    <use href="#sakuraFlower" transform="translate(742, 178) scale(0.85)" />
+    <use href="#sakuraFlower" transform="translate(788, 232) scale(0.95)" />
+    <use href="#sakuraFlower" transform="translate(825, 205) scale(0.7)" />
+    <use href="#sakuraFlower" transform="translate(862, 224) scale(0.8)" />
+  </g>
+
+  
+  <g class="p1"><use href="#sakuraPetalA" x="180" y="0" /></g>
+  <g class="p3"><use href="#sakuraPetalA" x="340" y="0" /></g>
+  <g class="p4"><use href="#sakuraPetalB" x="430" y="0" /></g>
+  <g class="p6"><use href="#sakuraPetalA" x="560" y="0" /></g>
+  <g class="p7"><use href="#sakuraPetalB" x="650" y="0" /></g>
+  <g class="p9"><use href="#sakuraPetalA" x="790" y="0" /></g>
+  <g class="p10"><use href="#sakuraPetalB" x="880" y="0" /></g>
+  <g class="p12"><use href="#sakuraPetalA" x="290" y="0" /></g>
+
+  
+  <rect x="0.5" y="0.5" width="899" height="259" rx="16" fill="none" stroke="#e0aaff" stroke-opacity="0.28" stroke-width="1" />
+</svg>
